@@ -1,0 +1,64 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment & secrets
+.env
+.env.*.local
+*.env
+
+# Streamlit
+.streamlit/
+# Streamlit-generated cache
+.streamlit/cache/
+.streamlit/logs/
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs & outputs
+*.log
+logs/
+*.out
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+
+# Test & coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.orig
+
+# OS-specific
+Thumbs.db
+ehthumbs.db
+desktop.ini
